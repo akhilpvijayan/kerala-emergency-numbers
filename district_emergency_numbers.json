@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-08T17:27:50+0000",
+  "generated_at": "2026-11-15T18:20:49+0000",
   "state_level_numbers": {
     "kerala_emergency_112": "112",
     "kseoc_state_disaster_control_room": "1070 / 1079 / 0471-2778800",
@@ -1117,41 +1117,161 @@
     },
     "Wayanad": {
       "district": "Wayanad",
-      "source_url": "https://wayanad.nic.in/en/helpline/",
+      "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf",
       "numbers": [
         {
-          "category": "police",
-          "label": "Police Station",
-          "number": "100",
-          "source_url": "https://wayanad.nic.in/en/helpline/"
-        },
-        {
-          "category": "fire",
-          "label": "Fire Station",
-          "number": "101",
-          "source_url": "https://wayanad.nic.in/en/helpline/"
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-5240390",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
         },
         {
           "category": "other",
-          "label": "Child Line",
-          "number": "1098",
-          "source_url": "https://wayanad.nic.in/en/helpline/"
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6202230",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
         },
         {
           "category": "other",
-          "label": "Womens Helpline",
-          "number": "1091",
-          "source_url": "https://wayanad.nic.in/en/helpline/"
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6202259",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
         },
         {
           "category": "other",
-          "label": "Highway Alert",
-          "number": "100",
-          "source_url": "https://wayanad.nic.in/en/helpline/"
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6202333",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6202521",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6202525",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6202532",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6203101",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6203906",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6204151",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6205844",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6205949",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "0493-6224217",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "8078409770",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "8547616021",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9072615312",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9446008329",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9446008330",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9447097702",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9447204666",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9495099914",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9497920122",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9497980125",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9497996974",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
+        },
+        {
+          "category": "other",
+          "label": "From KSDMA PDF directory (uncategorized)",
+          "number": "9946105493",
+          "source_url": "https://sdma.kerala.gov.in/wp-content/uploads/2023/05/DM-DIRECTORY.pdf"
         }
       ],
-      "status": "ok",
-      "error": null
+      "status": "ok_fallback_pdf",
+      "error": "Primary nic.in scrape failed — these numbers are from the KSDMA state PDF directory fallback and are uncategorized. Verify before publishing."
     },
     "Kannur": {
       "district": "Kannur",

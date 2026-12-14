@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:44:42+0000",
+  "generated_at": "2026-12-14T03:01:50+0000",
   "state_level_numbers": {
     "kerala_emergency_112": "112",
     "kseoc_state_disaster_control_room": "1070 / 1079 / 0471-2778800",
@@ -598,63 +598,9 @@
           "source_url": "https://idukki.nic.in/en/helpline/"
         },
         {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
+          "category": "deoc",
+          "label": "Idukki District Emergency Operation Center Phone Numbers",
           "number": "9383463036",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "100",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1098",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1091",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1090",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1961",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1967",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1056",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1800-425-5313",
-          "source_url": "https://idukki.nic.in/en/helpline/"
-        },
-        {
-          "category": "other",
-          "label": "Unlabeled (source page had ambiguous layout — verify manually)",
-          "number": "1912",
           "source_url": "https://idukki.nic.in/en/helpline/"
         },
         {
@@ -676,9 +622,39 @@
           "source_url": "https://idukki.nic.in/en/helpline/"
         },
         {
+          "category": "other",
+          "label": "Crime Stopper",
+          "number": "1090",
+          "source_url": "https://idukki.nic.in/en/helpline/"
+        },
+        {
+          "category": "other",
+          "label": "Call Center  for General Query",
+          "number": "1961",
+          "source_url": "https://idukki.nic.in/en/helpline/"
+        },
+        {
+          "category": "other",
+          "label": "1967 (Toll free no:)",
+          "number": "1967",
+          "source_url": "https://idukki.nic.in/en/helpline/"
+        },
+        {
+          "category": "other",
+          "label": "BSNL Toll free No: 1056 | 0471- 2552056 (Other connections)",
+          "number": "1056",
+          "source_url": "https://idukki.nic.in/en/helpline/"
+        },
+        {
           "category": "kwa",
           "label": "Kerala Water Authority (Toll free no.)",
           "number": "1800-425-5313",
+          "source_url": "https://idukki.nic.in/en/helpline/"
+        },
+        {
+          "category": "other",
+          "label": "1912 | 0471- 2555544",
+          "number": "1912",
           "source_url": "https://idukki.nic.in/en/helpline/"
         }
       ],
